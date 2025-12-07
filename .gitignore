@@ -1,0 +1,53 @@
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Logs
+*.log
+
+# Built APKs
+*.apk
+*.aab
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle cache
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# NDK
+obj/
+
+# IntelliJ IDEA
+*.iml
+*.iws
+.idea/
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build
+.externalNativeBuild
+.cxx/
+
+# Misc
+*.swp
+*~
+.DS_Store
